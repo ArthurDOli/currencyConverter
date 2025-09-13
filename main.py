@@ -48,7 +48,7 @@ def select_secundary_currency():
             print("Coin not found.")
 
         repeticao = input("Do you want to perform another conversion? (y/n)")
-        if repeticao.lower != 'y':
+        if repeticao.lower() != 'y':
             print("Closing program.")
             break
 
